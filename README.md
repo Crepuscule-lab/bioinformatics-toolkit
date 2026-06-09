@@ -15,3 +15,4 @@ Ensure you have Python 3.x installed. Run the script directly from the terminal:
 
 ```bash
 python sequence_analyzer.py# bioinformatics-toolkit
+# bioinformatics-toolkit
